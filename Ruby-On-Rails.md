@@ -1,4 +1,3 @@
-# Ruby On Rails
 
 Ruby on Rails é um framework serve-side de para aplicação web, é importante mencionarmos que Ruby é uma linguagem de programação e Ruby on Rails é o framework, entretanto veremos a seguir porque esse framework está ser tornando um dos mais usados entre a comunidade de desenvolvedores.
 
